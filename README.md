@@ -107,7 +107,7 @@ project/
 
 ```
 git clone https://github.com/AdishAZ/Movie-Recommendation-System-using-ML.git
-cd YOUR_REPO_NAME
+cd Movie-Recommendation-System-using-ML
 ```
 
 ### 2. Install Dependencies
