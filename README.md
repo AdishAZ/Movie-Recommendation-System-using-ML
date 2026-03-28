@@ -132,7 +132,8 @@ streamlit run app.py
 
 ## Screenshots
 
-![Recommendation System]({FB4C55A2-17E6-4A85-B6EC-495D67DE6BA5}.png)
+<img width="912" height="797" alt="{C118436B-DD23-489B-84EC-40B7BB3368FD}" src="https://github.com/user-attachments/assets/ad18e0c7-3e7c-4eb8-aa9e-e4772395d0a6" />
+
 ---
 
 ## 📊 Example Output
